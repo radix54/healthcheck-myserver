@@ -69,7 +69,7 @@ install_openrc:
 install:
 	@echo "Setting file permissions..."
 	@chmod +x $(PWD)/$(PY_FILE)
-	@cp $(PWD)/$(ENV_FILE).example $(PWD)/$(ENV_FILE)
+	@touch $(PWD)/$(ENV_FILE)
 	@chmod 644 $(PWD)/$(ENV_FILE)
 	@echo "Installing the service..."
 ifeq ($(INIT_SYSTEM),systemd)
